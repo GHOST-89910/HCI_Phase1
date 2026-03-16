@@ -1,0 +1,9 @@
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\AiFitnessApp\bin\Debug\AiFitnessApp.exe
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\AiFitnessApp\bin\Debug\AiFitnessApp.pdb
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\AiFitnessApp\bin\Debug\libTUIO.dll
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\AiFitnessApp\bin\Debug\libTUIO.pdb
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\AiFitnessApp\obj\Debug\AiFitnessApp.csproj.AssemblyReference.cache
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\AiFitnessApp\obj\Debug\AiFitnessApp.csproj.CoreCompileInputs.cache
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\AiFitnessApp\obj\Debug\AiFitnes.972856A3.Up2Date
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\AiFitnessApp\obj\Debug\AiFitnessApp.exe
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\AiFitnessApp\obj\Debug\AiFitnessApp.pdb

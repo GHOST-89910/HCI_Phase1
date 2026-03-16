@@ -1,0 +1,6 @@
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\bin\Debug\libTUIO.dll
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\bin\Debug\libTUIO.pdb
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\obj\Debug\TUIO_LIB.csproj.AssemblyReference.cache
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\obj\Debug\TUIO_LIB.csproj.CoreCompileInputs.cache
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\obj\Debug\libTUIO.dll
+D:\Studio\MSA\Spring26\HCI\Project\Ai Fittness\TUIO11_NET-master\obj\Debug\libTUIO.pdb
